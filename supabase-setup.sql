@@ -18,7 +18,8 @@ create table if not exists public.voice_studio_clips (
 create index if not exists voice_studio_created_idx on public.voice_studio_clips(created_at desc, id);
 alter table public.voice_studio_clips enable row level security;
 revoke all on public.voice_studio_clips from public, anon, authenticated;
-grant select, insert on public.voice_studio_clips to service_role;
+grant select, insert, delete on public.voice_studio_clips to service_role;
+grant update (name) on public.voice_studio_clips to service_role;
 insert into storage.buckets (id, name, public, file_size_limit)
 values ('grid-duel-voice-studio', 'grid-duel-voice-studio', false, 6291456)
 on conflict (id) do update set public=false, file_size_limit=6291456;

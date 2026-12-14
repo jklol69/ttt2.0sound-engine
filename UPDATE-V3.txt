@@ -1,0 +1,10 @@
+GRID//DUEL VOICE STUDIO V3 (includes V2)
+
+1. Run supabase-update-v3.sql in your existing Voice Studio Supabase SQL Editor.
+   No separate V2 SQL is required. Existing data remains intact.
+2. Copy the contents of this ZIP into ttt2.0sound-engine (NOT ttt2.0).
+   Keep public/index.html inside public/.
+3. Replace files, Commit, Push, deploy existing Render service, refresh browser.
+4. UPLOAD and FINISHED now have Rename and Delete. EDIT has loudness normalization.
+
+Rename changes only shared clip display names. See README.md for details.
